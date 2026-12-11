@@ -18,7 +18,7 @@ Elle ne remplace pas les engagements de confidentialité distincts convenus avec
 
 Le Site est exploité par **Jonathan Deschênes**, travailleur autonome offrant des services de conception web, de développement d'applications, d'automatisation et d'intégration de l'intelligence artificielle aux PME, établi au Québec.
 
-Conformément à la Loi 25, **Jonathan Deschênes agit à titre de responsable de la protection des renseignements personnels** pour cette entreprise. Vous pouvez le joindre en tout temps à [info@jodeschenes.com](mailto:info@jodeschenes.com) pour toute question relative à vos renseignements personnels.
+Conformément à la Loi 25, **Jonathan Deschênes agit à titre de responsable de la protection des renseignements personnels** pour cette entreprise. Vous pouvez le joindre en tout temps à [deschenesjonathan1126@gmail.com](mailto:deschenesjonathan1126@gmail.com) pour toute question relative à vos renseignements personnels.
 
 ## Quels renseignements sont collectés ?
 
@@ -80,7 +80,7 @@ Conformément à la _Loi sur la protection des renseignements personnels dans le
 - **droit à la portabilité** : recevoir, dans un format technologique structuré et couramment utilisé, les renseignements informatisés que vous avez fournis, ou en demander la transmission à un tiers;
 - **droit à la suppression** : demander la suppression de vos renseignements, sous réserve des obligations légales de conservation applicables.
 
-Pour exercer l'un de ces droits, écrivez à [info@jodeschenes.com](mailto:info@jodeschenes.com). Une réponse vous sera transmise dans un délai maximal de **30 jours**.
+Pour exercer l'un de ces droits, écrivez à [deschenesjonathan1126@gmail.com](mailto:deschenesjonathan1126@gmail.com). Une réponse vous sera transmise dans un délai maximal de **30 jours**.
 
 ## Témoins (cookies) et analytique
 
@@ -108,7 +108,7 @@ Cette politique peut être mise à jour en tout temps afin de refléter l'évolu
 ### Éditeur
 
 Jonathan Deschênes — entreprise individuelle (travailleur autonome), région du Québec, Canada.
-Courriel : [info@jodeschenes.com](mailto:info@jodeschenes.com)
+Courriel : [deschenesjonathan1126@gmail.com](mailto:deschenesjonathan1126@gmail.com)
 
 ### Hébergement
 

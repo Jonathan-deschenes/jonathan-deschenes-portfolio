@@ -30,7 +30,7 @@ describe("POST /api/contact", () => {
 
     expect(sendMock).toHaveBeenCalledTimes(2);
 
-    const [visitorCall, ownerCall] = sendMock.mock.calls.map((c) => c[0]);
+    const [ownerCall, visitorCall] = sendMock.mock.calls.map((c) => c[0]);
     expect(visitorCall).toMatchObject({
       to: validPayload.email,
       subject: "Confirmation : votre message a été reçu",
@@ -87,8 +87,23 @@ describe("POST /api/contact", () => {
     const res = await POST(jsonRequest(URL, validPayload, ipHeader("2.2.2.7")));
     expect(res.status).toBe(202);
     expect((await res.json()).message).toBe(
+      "Message reçu mais l'envoi du courriel de notification a échoué. Je vous reviens rapidement."
+    );
+  });
+
+  it("visitor confirmation failure: notification still sent, returns 202 with the soft-failure message", async () => {
+    sendMock
+      .mockResolvedValueOnce({ data: { id: "ok-notify" }, error: null })
+      .mockResolvedValueOnce({
+        data: null,
+        error: { message: "Unverified domain: can only send to your own email" },
+      });
+    const res = await POST(jsonRequest(URL, validPayload, ipHeader("2.2.2.7b")));
+    expect(res.status).toBe(202);
+    expect((await res.json()).message).toBe(
       "Message reçu mais l'envoi du courriel de confirmation a échoué. Je vous reviens rapidement."
     );
+    expect(sendMock).toHaveBeenCalledTimes(2);
   });
 
   it("escapes HTML/script injection in the email content sent to Resend", async () => {
