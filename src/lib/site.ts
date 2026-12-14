@@ -14,7 +14,7 @@ export const site = {
 	name: "Jonathan Deschênes",
 	shortName: "JD",
 	baseUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://jodeschenes.com",
-	email: "info@jodeschenes.com",
+	email: "deschenesjonathan1126@gmail.com",
 	region: "Québec",
 	bookingUrl: rawBookingUrl,
 	bookingEmbedUrl: toEmbedUrl(rawBookingUrl),

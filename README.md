@@ -62,6 +62,7 @@ public/og.svg             # Image d'aperçu social
 ## Workflow contacts (Temps 1)
 
 Chaque formulaire :
+
 1. Valide les données (Zod) et filtre les bots (honeypot)
 2. Envoie un courriel de confirmation au visiteur (Resend)
 3. Envoie une notification interne avec les détails
@@ -87,4 +88,3 @@ de l'invitation calendrier native de Cal.com.
    - `RESEND_API_KEY`
    - `RESEND_FROM`
    - `NOTIFY_EMAIL`
-4. Vérifier le domaine dans Resend (DKIM/SPF/DMARC)

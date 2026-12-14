@@ -19,7 +19,7 @@ En consultant ou en utilisant le Site, l'utilisateur reconnaît avoir lu, compri
 - **Nom** : Jonathan Deschênes
 - **Statut** : travailleur autonome
 - **Domaine** : jodeschenes.com
-- **Courriel de contact** : [info@jodeschenes.com](mailto:info@jodeschenes.com)
+- **Courriel de contact** : [deschenesjonathan1126@gmail.com](mailto:deschenesjonathan1126@gmail.com)
 
 ## 3. Objet du Site
 
@@ -95,7 +95,7 @@ Les présentes Conditions sont régies par les lois applicables dans la province
 Pour toute question concernant les présentes Conditions, vous pouvez communiquer avec :
 
 **Jonathan Deschênes**  
-Courriel : [info@jodeschenes.com](mailto:info@jodeschenes.com)  
+Courriel : [deschenesjonathan1126@gmail.com](mailto:deschenesjonathan1126@gmail.com)  
 Site : jodeschenes.com
 
 ---
